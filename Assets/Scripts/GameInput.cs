@@ -16,7 +16,6 @@ public class GameInput : MonoBehaviour
     }
 
     private void Interact_performed(UnityEngine.InputSystem.InputAction.CallbackContext obj){
-        Debug.Log("Interact button pressed");
         OnInteractAction?.Invoke(this, EventArgs.Empty);
     }
     public Vector2 GetMovementVectorNormalized(){
